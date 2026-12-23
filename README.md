@@ -1,0 +1,1 @@
+# scanfix-privacy
